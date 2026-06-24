@@ -1,0 +1,61 @@
+================================================================================
+                              TAX INVOICE
+================================================================================
+INVOICE NO    : INV-2024-00847
+INVOICE DATE  : 15 November 2024
+DUE DATE      : 15 December 2024
+CURRENCY      : INR
+================================================================================
+
+FROM (Vendor):
+TechSolutions Private Limited
+403, Tech Tower, Whitefield Road
+Bengaluru – 560066, Karnataka, India
+Email   : billing@techsolutions.in
+Phone   : +91-80-4567-8900
+GSTIN   : 29AABCT1234M1ZX
+PAN     : AABCT1234M
+
+TO (Client):
+GlobalRetail Corp
+12, Commerce Park, Sector 18
+Noida – 201301, Uttar Pradesh, India
+Email   : accounts@globalretail.com
+Contact : Mr. Rajesh Kumar
+
+================================================================================
+                           LINE ITEMS
+================================================================================
+S.No | Description                             | Qty | Unit Price | Total
+-----|------------------------------------------|-----|------------|----------
+1    | Custom ERP Software Development (hrs)   | 120 |  2,500.00  | 3,00,000
+2    | Cloud Infrastructure Setup (AWS)        |   1 | 45,000.00  |  45,000
+3    | UI/UX Design & Prototyping              |  40 |  1,800.00  |  72,000
+4    | API Integration Services                |   1 | 28,000.00  |  28,000
+5    | Technical Documentation                 |  15 |    800.00  |  12,000
+================================================================================
+
+SUBTOTAL                          :  ₹4,57,000.00
+DISCOUNT (5%)                     :   ₹22,850.00
+                                    -----------
+TAXABLE AMOUNT                    :  ₹4,34,150.00
+CGST @ 9%                         :   ₹39,073.50
+SGST @ 9%                         :   ₹39,073.50
+                                    -----------
+TOTAL AMOUNT DUE                  :  ₹5,12,297.00
+================================================================================
+
+PAYMENT DETAILS:
+Method        : Bank Transfer (NEFT/RTGS)
+Bank          : HDFC Bank Ltd
+Account Name  : TechSolutions Private Limited
+Account No    : 50200012345678
+IFSC Code     : HDFC0001234
+Branch        : Whitefield, Bengaluru
+
+NOTES:
+- Payment due within 30 days of invoice date.
+- Late payments will attract 2% interest per month.
+- This is a computer-generated invoice and does not require a signature.
+- Subject to Bengaluru jurisdiction.
+================================================================================

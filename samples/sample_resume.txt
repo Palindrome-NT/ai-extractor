@@ -1,0 +1,53 @@
+naman tiwari
+Email: naman.tiwari@email.com | Phone: +91-98765-43210
+Location: Bengaluru, Karnataka, India
+LinkedIn: linkedin.com/in/namantiwari | GitHub: github.com/namantiwari
+
+PROFESSIONAL SUMMARY
+Full-stack software engineer with 4+ years of experience building scalable web applications and data pipelines. Passionate about AI/ML integration, cloud-native architectures, and open-source contribution.
+
+SKILLS
+Languages   : JavaScript, TypeScript, Python, Java
+Frontend    : React.js, Next.js, HTML5, CSS3, Tailwind CSS
+Backend     : Node.js, Express, FastAPI, Django
+Databases   : PostgreSQL, MongoDB, Redis, Elasticsearch
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, GitHub Actions, Terraform
+AI/ML       : LangChain, OpenAI API, Hugging Face, scikit-learn, TensorFlow
+
+WORK EXPERIENCE
+
+Senior Software Engineer — Infosys Ltd., Bengaluru
+Jan 2022 – Present
+- Architected a microservices-based e-commerce platform serving 2M+ daily active users
+- Reduced API response time by 40% through Redis caching and query optimization
+- Led a team of 6 engineers in delivering 3 major product releases on schedule
+- Integrated GPT-4 for intelligent product search, increasing conversion rate by 18%
+
+Software Engineer — Wipro Technologies, Hyderabad
+Jun 2020 – Dec 2021
+- Built RESTful APIs for a banking portal processing ₹500Cr+ transactions/day
+- Implemented CI/CD pipelines using Jenkins and Docker, reducing deployment time by 60%
+- Developed an automated testing suite achieving 90% code coverage
+
+EDUCATION
+
+B.Tech in Computer Science & Engineering
+National Institute of Technology, Warangal | 2016 – 2020 | CGPA: 8.7/10
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect – Associate (2023)
+- Google Cloud Professional Data Engineer (2022)
+- MongoDB Certified Developer (2021)
+
+PROJECTS
+
+AI Document Extractor
+A Node.js CLI tool that uses Gemini AI to extract structured JSON from PDFs, HTML, and text documents.
+Technologies: Node.js, Google Gemini API, Zod, pdf-parse, Commander.js
+
+Smart Inventory Manager
+Real-time inventory tracking system with demand forecasting using ML models.
+Technologies: Python, FastAPI, TensorFlow, PostgreSQL, React.js
+
+LANGUAGES
+English (Professional), Hindi (Native), Kannada (Conversational)
